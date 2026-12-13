@@ -1,5 +1,6 @@
 ---
 f_link: http://bit.ly/3EeLcqo
+f_link_sponsored: true
 f_product-name: '''Snow Wander'' Beanie'
 f_price: $695 USD
 title: BEAST

@@ -1,5 +1,6 @@
 ---
 f_link: http://bit.ly/3AkwnSc
+f_link_sponsored: true
 f_product-name: Sweater Overshirt
 f_price: $7,395 USD
 title: BEAST

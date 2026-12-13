@@ -1,5 +1,6 @@
 ---
 f_link: http://bit.ly/3TLJItk
+f_link_sponsored: true
 f_product-name: '''Snow Wander'' Icer Jacket'
 f_price: $7,250 USD
 title: BEAST

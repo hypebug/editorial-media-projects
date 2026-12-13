@@ -1,5 +1,6 @@
 ---
 f_link: https://bit.ly/3GmSECq
+f_link_sponsored: true
 f_product-name: Timmy Puffer Jacket
 f_price: $4,525 USD
 title: BEAST

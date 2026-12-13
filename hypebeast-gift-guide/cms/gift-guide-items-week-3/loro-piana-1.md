@@ -1,5 +1,6 @@
 ---
 f_link: http://bit.ly/3GoCI2x
+f_link_sponsored: true
 f_product-name: '''Snow Wander’ Mezzocollo Jumper'
 f_price: $3,995 USD
 title: BEAST

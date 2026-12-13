@@ -27,6 +27,7 @@ f_index-logo:
   url: /assets/external/63d9e541c1b722959313bc43_week_03_hypebeast_partner_logo.svg
   alt: null
 f_link-2: http://bit.ly/3EMJcpt
+f_link_sponsored: true
 f_custom-sort-order: 1
 layout: '[gift-guide-items-week-4].html'
 tags: gift-guide-items-week-4

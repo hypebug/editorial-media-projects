@@ -27,6 +27,7 @@ f_image:
   url: /assets/external/63d9e541c1b72220aa13bc5d_ck_product-1.png
   alt: null
 f_link-2: http://bit.ly/3H9D6mf
+f_link_sponsored: true
 f_custom-sort-order: 6
 layout: '[gift-guide-items-week-4].html'
 tags: gift-guide-items-week-4

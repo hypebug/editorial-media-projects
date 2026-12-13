@@ -1,5 +1,6 @@
 ---
 f_link: http://bit.ly/3ht3sVw
+f_link_sponsored: true
 f_week-number: Week 5
 f_brand: Burberry
 f_product-name: Logo Wool Jacquard Scarf

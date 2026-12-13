@@ -449,6 +449,11 @@ collections:
         label: Link
         widget: string
         required: false
+      - name: f_link_sponsored
+        label: Sponsored product link
+        widget: boolean
+        default: false
+        required: false
       - hint: ''
         name: f_custom-sort-order
         label: Custom sort order
@@ -537,6 +542,11 @@ collections:
         name: f_link
         label: Link
         widget: string
+        required: false
+      - name: f_link_sponsored
+        label: Sponsored product link
+        widget: boolean
+        default: false
         required: false
       - hint: >-
           Add Brand logo - ensure that this is created within the PSD template
@@ -650,6 +660,11 @@ collections:
         name: f_link
         label: Link
         widget: string
+        required: false
+      - name: f_link_sponsored
+        label: Sponsored product link
+        widget: boolean
+        default: false
         required: false
       - hint: ''
         name: f_brand-logo

@@ -1,5 +1,6 @@
 ---
 f_link: http://bit.ly/3V5uYH2
+f_link_sponsored: true
 f_product-name: '''Snow Wander'' Quilted Boots'
 f_price: $2,145 USD
 title: BEAST

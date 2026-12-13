@@ -1,5 +1,6 @@
 ---
 f_link: https://bit.ly/3PohsMP
+f_link_sponsored: true
 f_week-number: Week 5
 f_brand: Burberry
 f_product-name: Vintage Check Bouclé Mini Lola Bag
