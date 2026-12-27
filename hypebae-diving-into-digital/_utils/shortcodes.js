@@ -2,6 +2,7 @@ const Image = require("@11ty/eleventy-img");
 const path = require('path');
 const {formatPrice, ecommerceFormat, convertPrice} = require('./money/utils');
 const fetch = require('node-fetch');
+const canonicalOrigin = require('../cms/_data/canonicalOrigin');
 
 let config;
 
@@ -152,6 +153,10 @@ module.exports = function (eleventyConfig) {
                     break;
                 }
             }
+        }
+
+        if (seo && seo.noindex === false && this.page && this.page.url) {
+            seoString += `<link rel="canonical" href="${htmlEntities(canonicalOrigin + this.page.url)}">`;
         }
 
         seoString += `<meta http-equiv="last-modified" content="${buildTime}" />`
